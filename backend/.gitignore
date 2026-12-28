@@ -1,0 +1,56 @@
+HELP.md
+target/
+models/
+../models/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+application-dev.yaml
+/hebtu_platform/backend-dev.err.log
+/hebtu_platform/backend-dev.log
+
+# 仓库卫生（M1/M2）：备份与运行时日志不应入库
+backups/
+*.zip
+*.log
+.tmp/
+
+# Keep private runtime configuration outside the tracked application defaults.
+**/.local/
+**/config/production-dev.yaml
+**/config/legacy-defaults.properties
+**/config/server.properties
+/deploy-all.ps1
+
+# Python deployment-helper caches
+__pycache__/
+*.pyc

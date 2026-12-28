@@ -1,0 +1,18 @@
+spring:
+  config:
+    # Preserve existing development JWT/SDK settings without inheriting a remote datasource.
+    # Resolve the private config from the workspace, backend repo, or module directory.
+    # An explicit LOCAL_DB_CONFIG path takes precedence for other launch locations.
+    import: "optional:classpath:application-dev.yaml,optional:file:./config/legacy-defaults.properties,optional:file:./config/production-dev.yaml,optional:file:./backend/hebtu_platform/.local/database.properties,optional:file:./hebtu_platform/.local/database.properties,optional:file:./.local/database.properties,optional:file:${LOCAL_DB_CONFIG:./.local/database.properties}"
+  datasource:
+    url: ${DB_URL:jdbc:mysql://127.0.0.1:3306/hebtu_platform?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true}
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:${local.db.password}}
+
+server:
+  port: 8080
+
+app:
+  jobs:
+    ai-review-recovery-enabled: false
+    wechat-stats-sync-enabled: false
