@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 96" role="img" aria-label="宣传管理平台 logo">
+  <defs>
+    <linearGradient id="bookGreen" x1="18" y1="60" x2="104" y2="88" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#24a847"/>
+      <stop offset="1" stop-color="#65bd3d"/>
+    </linearGradient>
+    <linearGradient id="personOrange" x1="59" y1="8" x2="88" y2="53" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffb000"/>
+      <stop offset="1" stop-color="#ff8a00"/>
+    </linearGradient>
+  </defs>
+  <path d="M17 33v48c14.5-8 30.5-8 46 1V35C49.5 25.5 32.5 24 17 33Z" fill="#fff" stroke="#31aa48" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M103 33v48c-14.5-8-30.5-8-46 1V35c13.5-9.5 30.5-11 46-2Z" fill="#fff" stroke="#31aa48" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M23 41v34c12-4.8 24-3.9 36 2V44c-10.8-6.6-23.6-7.4-36-3Z" fill="url(#bookGreen)" opacity=".96"/>
+  <path d="M97 41v34c-12-4.8-24-3.9-36 2V44c10.8-6.6 23.6-7.4 36-3Z" fill="url(#bookGreen)" opacity=".96"/>
+  <path d="M61 31c-7 4.8-13 12.4-17.5 23.1l12.8-5.1L61 70l7.8-23.2 13.7 6.9C78 43.1 71.6 36 61 31Z" fill="url(#personOrange)"/>
+  <circle cx="62" cy="20" r="8" fill="url(#personOrange)"/>
+  <path d="m85.5 9 3.8 7.3 8.1 1.4-5.7 5.9 1.2 8.1-7.4-3.6-7.4 3.6 1.2-8.1-5.7-5.9 8.1-1.4 3.8-7.3Z" fill="#ffb000"/>
+</svg>

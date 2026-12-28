@@ -1,0 +1,28 @@
+.practice-materials { color: #1e293b; }
+.practice-materials .material-panel { margin-top: 20px; padding: 24px; border: 1px solid #e2e8f0; border-radius: 14px; background: white; }
+.practice-materials .material-field { display: flex; flex-direction: column; gap: 7px; min-width: 0; font-size: 13px; font-weight: 500; }
+.practice-materials input:not([type=file]), .practice-materials select, .practice-materials textarea { width: 100%; min-width: 0; border: 1px solid #cbd5e1; border-radius: 7px; padding: 9px 11px; background: white; font: inherit; color: #1e293b; }
+.practice-materials textarea { resize: vertical; line-height: 1.8; }
+.practice-materials input:focus, .practice-materials select:focus, .practice-materials textarea:focus { outline: 2px solid var(--primary-color); outline-offset: 2px; }
+.practice-materials :disabled { cursor: not-allowed; }
+.practice-materials .material-field small { font-size: 12px; font-weight: 400; color: #64748b; }
+.practice-materials .material-state { display: flex; min-height: 230px; flex-direction: column; align-items: center; justify-content: center; gap: 16px; color: #64748b; text-align: center; }
+.practice-materials .material-error { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 8px; background: #fff7ed; color: #9a3412; font-size: 13px; }
+.practice-materials .material-note { border-radius: 10px; padding: 16px; background: #f8fafc; font-size: 13px; line-height: 1.9; color: #64748b; }
+.practice-materials .material-filters { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; margin-bottom: 20px; }
+.practice-materials .material-filters .material-field { width: 160px; }
+.practice-materials .material-filters .material-search { flex: 1; min-width: 200px; }
+.practice-materials .material-pagination { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-top: 20px; font-size: 13px; color: #64748b; }
+.practice-materials .material-table-scroll { max-height: 540px; overflow: auto; border: 1px solid #e2e8f0; border-radius: 10px; }
+.practice-materials .material-table { width: 100%; min-width: 800px; border-collapse: collapse; text-align: left; font-size: 13px; }
+.practice-materials .material-table th, .practice-materials .material-table td { padding: 16px; border-bottom: 1px solid #e2e8f0; }
+.practice-materials .material-table thead th { position: sticky; top: 0; z-index: 1; background: #f8fafc; color: #64748b; white-space: nowrap; }
+.practice-materials .material-table tbody th { font-weight: 500; }
+.practice-materials .material-title { text-align: left; overflow-wrap: anywhere; font-weight: 600; }
+.practice-materials .material-title:hover { color: var(--primary-color); text-decoration: underline; }
+.practice-materials .material-status { padding: 4px 10px; border-radius: 999px; font-size: 12px; white-space: nowrap; }
+.practice-materials .material-status.PENDING { background: #eff6ff; color: #1d4ed8; }
+.practice-materials .material-status.ADOPTED { background: #ecfdf5; color: #047857; }
+.practice-materials .material-status.REJECTED { background: #f1f5f9; color: #64748b; }
+.practice-materials .material-dialog-body { max-height: 68vh; overflow: auto; padding: 24px; }
+@media (max-width: 700px) { .practice-materials .material-panel { padding: 16px; }.practice-materials .material-filters .material-field { flex: 1; min-width: 130px; }.practice-materials .material-dialog-body { padding: 16px; } }
